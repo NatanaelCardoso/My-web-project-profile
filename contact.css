@@ -1,0 +1,9 @@
+body{
+    background-color: rgb(41, 41, 41);
+}
+.imgWorkInProgress {
+    width: 600px;
+    height: 400px;
+    display: block;
+    margin: 0 auto; 
+}
